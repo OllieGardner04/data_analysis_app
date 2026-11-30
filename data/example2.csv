@@ -1,0 +1,17 @@
+Category,Grouping1,Grouping2,Grouping3,Value
+CategoryA,Group1,GroupA,G_1,9
+CategoryA,Group2,GroupB,G_2,5
+CategoryA,Group3,GroupC,G_3,1
+CategoryA,Group4,GroupD,G_4,8
+CategoryB,Group1,GroupE,G_5,7
+CategoryB,Group2,GroupF,G_6,1
+CategoryB,Group3,groupG,G_7,2
+CategoryB,Group4,groupH,G_8,2
+CategoryC,Group1,GroupA,G_9,8
+CategoryC,Group2,GroupB,G_10,6
+CategoryC,Group3,GroupC,G_11,2
+CategoryC,Group4,GroupD,G_12,3
+CategoryD,Group1,GroupE,G_13,7
+CategoryD,Group2,GroupF,G_14,4
+CategoryD,Group3,groupG,G_15,3
+CategoryD,Group4,groupH,G_16,9
